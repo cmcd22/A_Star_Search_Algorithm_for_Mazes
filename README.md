@@ -1,5 +1,6 @@
 ## Assignment code for utilizing depth-first and A* searches to navigate mazes
 
+- This repository contains code for a university assignment that utilizes ML to search mazes
 - *Much of the code was already provided, the task was to simply extend*.
 - The attached **report** details exactly what was added/expended upon
 
